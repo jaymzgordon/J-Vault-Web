@@ -161,3 +161,5 @@ This was a project that was out of my comfort zone. From woodwork to fret dressi
 I learned a bunch of things (mainly about being impatient and making assumptions, lessons I keep having to relearn in many painful permutations) and am glad I finally got it finished after so long
 
 J.
+
+<script>if (window.self !== window.top) { const s = document.createElement("style"); s.setAttribute("spa-preserve", ""); s.textContent = "html, body { width: 100% !important; overflow-x: clip } .sidebar, .breadcrumb-container, footer { display: none !important } .page > #quartz-body { display: block !important; padding: 0 1rem } .page-header { margin-top: 1.5rem !important } article iframe { max-width: 100% }"; document.head.append(s); document.querySelectorAll("a.external").forEach((a) => { a.target = "_blank"; a.rel = "noopener" }) }</script>

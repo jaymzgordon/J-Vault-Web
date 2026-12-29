@@ -147,4 +147,6 @@ If you've read this far, thanks for taking the time. Feel free to leave a commen
 
 See you next year.
 
+<script>if (window.self !== window.top) { const s = document.createElement("style"); s.setAttribute("spa-preserve", ""); s.textContent = "html, body { width: 100% !important; overflow-x: clip } .sidebar, .breadcrumb-container, footer { display: none !important } .page > #quartz-body { display: block !important; padding: 0 1rem } .page-header { margin-top: 1.5rem !important } article iframe { max-width: 100% }"; document.head.append(s); document.querySelectorAll("a.external").forEach((a) => { a.target = "_blank"; a.rel = "noopener" }) }</script>
+
 
