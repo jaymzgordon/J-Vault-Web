@@ -34,7 +34,7 @@ Despite me being so focused elsewhere these last few years, I've still been rele
 ### Mama, I'm Coming Home Video
 My acoustic version of this Ozzy Osbourne classic. I'm really pleased with how the track turned out, the vocal harmonies and acoustic guitar solo are particular favourite parts, and the video ended up looking pretty good too.
 
-- https://youtu.be/GCwkBKmjXzg?si=wP7ZjNtbGXqNobGm
+<iframe width="560" height="315" style="width:100%;max-width:560px;height:auto;aspect-ratio:16/9" src="https://www.youtube.com/embed/GCwkBKmjXzg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### Nailed to My Heart Single
 A throwback to the classic rock ballads I loved growing up, I was chuffed with how this one turned out. The vocal and production elements are all a little more polished and nuanced than some of my earlier work.
