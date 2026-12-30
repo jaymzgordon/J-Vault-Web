@@ -157,6 +157,8 @@ A gruesome tale of murder in a small town set to playful, carnivalesque musical 
 
 Speaking at the Innovation in Music 2026 conference was a highlight this year. I got to meet so many cool and interesting people and talk nerdy about music in the beautiful city of Aalborg in Denmark. Aside from my luggage not arriving on the same plane I did, I couldn't have asked for a better first conference experience.
 
+![](attachment/2026-review-InMusic-title-slide.png)
+
 ![[attachment/2026-review-Aalborg-church.jpg|300]]
 
 ![](attachment/2026-review-Aalborg-fountains.jpg)
